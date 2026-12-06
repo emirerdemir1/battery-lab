@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "battery-lab"
+version = "0.1.0"
+description = "Dependency-free lithium-ion battery modelling and pack analysis."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Emir Erdemir" }]
+keywords = ["battery", "lithium-ion", "bms", "soc", "equivalent-circuit", "kalman"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.scripts]
+battery-lab = "battery_lab.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/emirerdemir1/battery-lab"
+
+[tool.setuptools]
+packages = ["battery_lab"]
